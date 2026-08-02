@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Project Audit"
+  short_description: "Audit and compare remediated web project versions"
+  default_prompt: "Use $web-project-audit to audit this web project without modifying it."

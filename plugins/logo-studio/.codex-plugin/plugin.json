@@ -1,0 +1,22 @@
+{
+  "name": "logo-studio",
+  "version": "0.1.0",
+  "description": "Create, refine, validate, and package production-ready logo systems and optional adaptive brand manuals.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Logo Studio",
+    "shortDescription": "Logos y sistemas de identidad completos",
+    "longDescription": "Investiga, diseña, refina y valida logos profesionales; entrega variantes y puede desarrollar un manual de marca adaptado al negocio.",
+    "developerName": "Diego Gerardo",
+    "category": "Design",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $logo-studio para crear o mejorar mi identidad visual."
+  }
+}

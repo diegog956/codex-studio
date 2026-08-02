@@ -1,0 +1,22 @@
+{
+  "name": "slide-studio",
+  "version": "0.1.0",
+  "description": "Transform rough PowerPoint decks into premium, editable, animated academic presentations.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Slide Studio",
+    "shortDescription": "Presentaciones académicas premium y animadas",
+    "longDescription": "Rediseña o crea PowerPoints para charlas y cursos, preserva contenido, mejora recursos y entrega una presentación editable con animaciones nativas.",
+    "developerName": "Diego Gerardo",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $slide-studio para transformar mi presentación en una versión premium."
+  }
+}

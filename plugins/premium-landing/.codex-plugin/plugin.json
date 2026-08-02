@@ -1,0 +1,22 @@
+{
+  "name": "premium-landing",
+  "version": "0.1.0",
+  "description": "Research, design, build, validate, and publish premium conversion-focused landing pages end to end.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Premium Landing",
+    "shortDescription": "Landing pages premium de punta a punta",
+    "longDescription": "Investiga negocio y referencias, diseña, construye, audita y publica landing pages premium orientadas a conversión.",
+    "developerName": "Diego Gerardo",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $premium-landing para crear una landing page premium de punta a punta."
+  }
+}

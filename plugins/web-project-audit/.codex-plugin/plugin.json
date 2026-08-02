@@ -1,0 +1,22 @@
+{
+  "name": "web-project-audit",
+  "version": "0.1.0",
+  "description": "Audit web projects and optionally implement findings in an isolated comparison copy.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Web Project Audit",
+    "shortDescription": "Auditoría integral de proyectos web",
+    "longDescription": "Evalúa diseño, UX, accesibilidad, contenido, rendimiento, seguridad y calidad técnica; opcionalmente crea una versión corregida para comparar.",
+    "developerName": "Diego Gerardo",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $web-project-audit para auditar este proyecto web."
+  }
+}

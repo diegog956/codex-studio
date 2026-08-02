@@ -1,0 +1,22 @@
+{
+  "name": "website-discovery-brief",
+  "version": "0.1.0",
+  "description": "Turn business research, interviews, assets, constraints, and website goals into a portable model-neutral brief.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Website Discovery Brief",
+    "shortDescription": "Brief web profundo, portable y neutral",
+    "longDescription": "Releva el negocio, usuarios, oferta, objetivos y restricciones para producir un brief reutilizable por cualquier agente o proveedor.",
+    "developerName": "Diego Gerardo",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $website-discovery-brief para relevar mi negocio y preparar un brief web completo."
+  }
+}

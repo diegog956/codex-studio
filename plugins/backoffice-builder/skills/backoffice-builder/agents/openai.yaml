@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backoffice Builder"
+  short_description: "Construye backoffices completos y verificables"
+  default_prompt: "Usa $backoffice-builder para diseñar, construir y validar este backoffice de punta a punta."

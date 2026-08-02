@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo Studio"
+  short_description: "Create logos and adaptive brand systems"
+  default_prompt: "Use $logo-studio to create a production-ready logo and, if approved, an adaptive comprehensive brand system."

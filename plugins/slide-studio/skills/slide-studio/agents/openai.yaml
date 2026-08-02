@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slide Studio"
+  short_description: "Rediseña presentaciones académicas premium"
+  default_prompt: "Usa $slide-studio para transformar mi PPT básico en una presentación académica premium, editable y animada."

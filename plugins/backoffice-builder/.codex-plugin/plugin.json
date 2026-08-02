@@ -1,0 +1,22 @@
+{
+  "name": "backoffice-builder",
+  "version": "0.1.0",
+  "description": "Discover, design, build, validate, deploy, and operate production administrative systems and dashboards.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Backoffice Builder",
+    "shortDescription": "Backoffices productivos completos y seguros",
+    "longDescription": "Audita alcance y datos, diseña y construye dashboards y sistemas administrativos con roles, seguridad, pruebas y despliegue.",
+    "developerName": "Diego Gerardo",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $backoffice-builder para construir mi sistema administrativo."
+  }
+}

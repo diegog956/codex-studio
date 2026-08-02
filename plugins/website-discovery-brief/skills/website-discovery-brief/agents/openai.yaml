@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Discovery Brief"
+  short_description: "Build portable business briefs for web projects"
+  default_prompt: "Use $website-discovery-brief to understand this business and create a model-neutral web project handoff."

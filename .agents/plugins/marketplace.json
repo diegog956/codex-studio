@@ -1,0 +1,80 @@
+{
+  "name": "codex-studio",
+  "interface": {
+    "displayName": "Codex Studio"
+  },
+  "plugins": [
+    {
+      "name": "premium-landing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/premium-landing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "logo-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/logo-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "backoffice-builder",
+      "source": {
+        "source": "local",
+        "path": "./plugins/backoffice-builder"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "website-discovery-brief",
+      "source": {
+        "source": "local",
+        "path": "./plugins/website-discovery-brief"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "web-project-audit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/web-project-audit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "slide-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/slide-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
