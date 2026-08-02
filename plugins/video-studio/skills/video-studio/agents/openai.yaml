@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Studio"
+  short_description: "Edición inteligente de videos y clips sociales"
+  default_prompt: "Usa $video-studio para analizar y editar mis videos crudos, generar clips y subtítulos."

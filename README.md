@@ -10,6 +10,7 @@ Marketplace público de plugins de Codex desarrollados por Diego Gerardo.
 - **Website Discovery Brief:** relevamiento profundo y brief web portable para cualquier agente o proveedor.
 - **Web Project Audit:** auditoría integral y versión corregida aislada para comparar cuando se solicita.
 - **Slide Studio:** presentaciones académicas premium, editables y animadas.
+- **Video Studio:** edición inteligente de crudos, videos largos, clips sociales, subtítulos y corrección audiovisual.
 
 ## Instalación
 

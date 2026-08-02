@@ -1,0 +1,22 @@
+{
+  "name": "video-studio",
+  "version": "0.1.0",
+  "description": "Analyze and transform raw footage into polished long-form edits and social clips with accurate subtitles and audiovisual QA.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Video Studio",
+    "shortDescription": "Edición inteligente de videos y clips sociales",
+    "longDescription": "Analiza videos crudos, encuentra momentos fuertes, crea cortes largos y clips sociales, corrige imagen y audio, subtitula y valida los entregables.",
+    "developerName": "Diego Gerardo",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $video-studio para analizar y editar mis videos crudos, generar clips y subtítulos."
+  }
+}
