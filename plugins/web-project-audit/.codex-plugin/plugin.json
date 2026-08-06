@@ -1,6 +1,6 @@
 {
   "name": "web-project-audit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Audit web projects and optionally implement findings in an isolated comparison copy.",
   "author": {
     "name": "Diego Gerardo",

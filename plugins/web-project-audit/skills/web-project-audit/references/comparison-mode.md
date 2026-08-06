@@ -31,6 +31,14 @@ Create a remediation ledger keyed by the audit's stable finding IDs. For each fi
 
 Implement all `implemented` findings, including consequential refactors when justified, while preserving product intent and established architecture unless the audit demonstrates that architecture is the root problem. Do not invent claims, customer facts, brand decisions, policies, or production configuration. Resolve overlapping findings once at the root rather than stacking contradictory patches.
 
+Use specialist creation tools only to remediate a recorded finding, never to redesign opportunistically:
+
+- use `copywriting` for approved, evidence-backed copy corrections, then rerun CRO, factual, terminology, and Humanizer checks;
+- use Motion Primitives only when purposeful motion is part of the accepted direction and the existing stack supports it without disproportionate runtime cost; otherwise prefer a lighter native implementation and always test reduced motion;
+- use Haikei only for direction-appropriate vector geometry, exporting a sanitized and optimized local SVG with recorded source and current license rather than adding a hosted dependency or generic decoration;
+- use Realtime Colors to compare candidate role assignments, then validate the chosen palette across actual interaction states and WCAG contrast without overriding approved brand tokens;
+- use image generation only when a finding establishes a genuine asset gap, the result cannot be mistaken for factual evidence, and its intended use and replacement of supplied material are authorized. Preserve rights and provenance records.
+
 Install or update dependencies only inside the candidate, inspect packages and lifecycle scripts first, preserve the lockfile, and document supply-chain or bundle impact. Do not enable paid services or download assets without verified usage rights.
 
 ## Validate the candidate

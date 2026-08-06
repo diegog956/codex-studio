@@ -32,6 +32,7 @@ Read [methodology.md](references/methodology.md) and select only relevant dimens
 
 - **Planned project:** audit the brief, requirements, architecture, flows, design, content plan, risks, dependencies, and acceptance criteria before implementation.
 - **Existing codebase:** inspect code and configuration, then run the project safely and validate rendered behavior when possible.
+- **Incomplete project:** reconstruct the intended outcome from the brief, references, assets, current implementation, and operator statements. Separate defects from unfinished required scope, optional opportunities, blocked work, and contradictory requirements; never assume every absent conventional section or feature is missing.
 - **Live site:** inspect the deployed experience and public implementation evidence; connect findings to code only when the repository is also available.
 - **Design comparison:** compare implementation against authorized Figma files, screenshots, specifications, or reference hierarchy at matching viewports.
 - **Release audit:** focus on blockers, critical journeys, production configuration, rollback, monitoring, and known unverified dependencies.
@@ -77,6 +78,11 @@ For a planned project, challenge missing states, unclear ownership, unsupported 
 - Use `seo-audit` only for public, indexable experiences where discoverability matters.
 - Use `cro` only when conversion is an actual business objective.
 - Use `humanizer` in audit-only mode for important customer-facing copy; never rewrite without approval.
+- Use `customer-research` when supplied or reliable public evidence can materially test audience, language, objections, or positioning. Label proxies and gaps; do not turn missing research into invented certainty or an automatic blocker.
+- Use `copywriting` only to propose finding-backed alternatives during audit, or to implement approved content remediation inside `CREAR COMPARATIVA`. Preserve verified meaning, brand terminology, claims, and legal constraints; never manufacture proof.
+- Use `cloudflare:web-perf` when a safely runnable local or public target permits meaningful browser measurements. Distinguish measured lab evidence from inference and do not impose generic numeric budgets without project context.
+- Use Realtime Colors as an optional palette-prototyping aid when diagnosing color-role inconsistency. The approved brand/reference hierarchy and contrast measured in the real interface remain authoritative.
+- Keep Motion Primitives, Haikei, and image generation out of audit findings as solutions by default. Use them only inside `CREAR COMPARATIVA` when an accepted finding requires purposeful motion or a legitimate missing visual asset, and only under the safeguards in [comparison-mode.md](references/comparison-mode.md).
 - Use the applicable Figma design-to-code skill when an authorized Figma design is part of the source of truth.
 
 If a named specialist is unavailable or inapplicable, perform the equivalent checks directly and record the limitation. Specialist output is evidence, not authority; reconcile contradictions against the product context.

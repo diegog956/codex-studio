@@ -6,6 +6,8 @@ Select dimensions according to the product, lifecycle stage, audience, exposure,
 
 Check whether the intended users, jobs, outcomes, scope, success measures, constraints, and exclusions are coherent. For planned work, identify assumptions that need research or prototyping before expensive implementation.
 
+For an incomplete project, reconstruct the smallest coherent intended release and classify every apparent gap as `required unfinished scope`, `optional opportunity`, `blocked dependency`, `contradictory requirement`, or `not actually needed`. Base completion findings on evidence from the brief, references, implemented journeys, or explicit business goals rather than conventional page anatomy.
+
 ## Information architecture and UX
 
 Check navigation, hierarchy, task flow, terminology, feedback, discoverability, cognitive load, onboarding, empty/loading/error/success states, recovery, and mobile interaction. Evaluate real critical journeys rather than isolated screens.
