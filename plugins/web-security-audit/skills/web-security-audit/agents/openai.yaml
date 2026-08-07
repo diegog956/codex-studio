@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Security Audit"
+  short_description: "Auditoría web segura y verificable"
+  default_prompt: "Usa $web-security-audit para auditar la seguridad de este proyecto sin modificarlo."

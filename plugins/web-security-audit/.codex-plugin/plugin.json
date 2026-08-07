@@ -1,0 +1,22 @@
+{
+  "name": "web-security-audit",
+  "version": "0.1.0",
+  "description": "Threat-model-driven web security audits, isolated remediation, and explicitly authorized active validation.",
+  "author": {
+    "name": "Diego Gerardo",
+    "url": "https://github.com/diegog956"
+  },
+  "homepage": "https://github.com/diegog956/codex-studio",
+  "repository": "https://github.com/diegog956/codex-studio",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Web Security Audit",
+    "shortDescription": "Auditoría web segura y verificable",
+    "longDescription": "Modela amenazas, ejecuta controles deterministas y permite remediación aislada; Strix queda reservado para validación activa autorizada.",
+    "developerName": "Diego Gerardo",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "defaultPrompt": "Usa $web-security-audit para auditar la seguridad de este proyecto sin modificarlo."
+  }
+}

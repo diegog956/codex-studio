@@ -11,6 +11,7 @@ Marketplace público de plugins de Codex desarrollados por Diego Gerardo.
 - **Web Project Audit:** auditoría integral y versión corregida aislada para comparar cuando se solicita.
 - **Slide Studio:** presentaciones académicas premium, editables y animadas.
 - **Video Studio:** edición inteligente de crudos, videos largos, clips sociales, subtítulos y corrección audiovisual.
+- **Web Security Audit:** auditoría basada en amenazas, remediación aislada y validación activa autorizada.
 
 ## Instalación
 
